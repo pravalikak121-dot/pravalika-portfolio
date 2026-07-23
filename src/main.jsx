@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, Linkedin } from "react-icons/fa";
 import { createRoot } from "react-dom/client";
 import { motion } from "framer-motion";
 import {
@@ -241,8 +241,8 @@ function App() {
           <a className="contact-card" href="mailto:rpravalika357@gmail.com">
             <Mail /> Email
           </a>
-          <a className="contact-card" href="https://www.FaLinkedin.com/in/YOUR_FaLinkedin" target="_blank" rel="noreferrer">
-            <FaLinkedin /> FaLinkedin
+          <a className="contact-card" href="https://www.Linkedin.com/in/YOUR_Linkedin" target="_blank" rel="noreferrer">
+            <Linkedin /> Linkedin
           </a>
           <a className="contact-card" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer">
             <FaGithub /> GitHub
