@@ -8,16 +8,18 @@
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
-    "vite": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "framer-motion": "latest",
-    "lucide-react": "latest"
+    "react-icons": "^5.7.0",
+    "vite": "latest"
   },
   "devDependencies": {
-    "tailwindcss": "latest",
-    "postcss": "latest",
+    "@tailwindcss/postcss": "^4.3.3",
     "autoprefixer": "latest",
-    "gh-pages": "latest"
+    "gh-pages": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest"
   }
 }

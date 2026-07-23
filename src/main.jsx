@@ -1,8 +1,8 @@
 import React, { useState } from "react";
+import { FaGithub } from "react-icons/fa";
 import { createRoot } from "react-dom/client";
 import { motion } from "framer-motion";
 import {
-  Github,
   Linkedin,
   Mail,
   Download,
@@ -188,7 +188,7 @@ function App() {
                 ))}
               </div>
               <a className="inline-flex items-center gap-2 text-cyan-300" href={project.link} target="_blank" rel="noreferrer">
-                <Github size={16} /> View Repo
+                <FaGithub size={16} /> View Repo
               </a>
             </motion.div>
           ))}
@@ -246,7 +246,7 @@ function App() {
             <Linkedin /> LinkedIn
           </a>
           <a className="contact-card" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noreferrer">
-            <Github /> GitHub
+            <FaGithub /> GitHub
           </a>
         </div>
       </section>
